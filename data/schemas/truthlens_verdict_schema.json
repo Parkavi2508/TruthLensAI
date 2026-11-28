@@ -1,0 +1,62 @@
+{
+  "claim_id": "string",
+  "original_claim": "string",
+  "normalized_claim": "string|null",
+  "verdict": "SUPPORTED|CONTRADICTED|MISLEADING|UNANSWERABLE|INSUFFICIENT_EVIDENCE",
+  "claim_parts": [
+    {
+      "part_id": "string",
+      "indicator": "string|null",
+      "claimed_value": "number|string|null",
+      "unit": "string|null",
+      "geography": "string|null",
+      "population": "string|null",
+      "gender": "string|null",
+      "age_group": "string|null",
+      "period": "string|null",
+      "statistical_measure": "string|null"
+    }
+  ],
+  "matched_evidence": [
+    {
+      "source_title": "string",
+      "publisher": "string",
+      "report_year": "string|null",
+      "table_number": "string|null",
+      "page_number": "string|null",
+      "indicator": "string|null",
+      "value": "number|string|null",
+      "unit": "string|null",
+      "geography": "string|null",
+      "population": "string|null",
+      "period": "string|null",
+      "statistical_measure": "string|null",
+      "definition_or_note": "string|null",
+      "source_url": "string|null",
+      "support_type": "supports|contradicts|context"
+    }
+  ],
+  "comparison": {
+    "claimed_value": "number|string|null",
+    "official_value": "number|string|null",
+    "difference": "number|null",
+    "comparison_status": "matched|different|not_comparable|not_available"
+  },
+  "explanation": "string",
+  "caveats": [
+    "string"
+  ],
+  "follow_up_questions": [
+    "string"
+  ],
+  "abstained": "boolean",
+  "abstention_reason": "string|null",
+  "confidence": "number|null",
+  "validation": {
+    "citation_verified": "boolean",
+    "definition_match": "boolean|null",
+    "year_match": "boolean|null",
+    "scope_match": "boolean|null",
+    "contradictory_sources_found": "boolean"
+  }
+}

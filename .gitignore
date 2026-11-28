@@ -1,0 +1,57 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+scratch/
+*.log
+*.tmp
+
+# Local database and test artifacts
+data/history/*.db
+data/history/*.db-shm
+data/history/*.db-wal
+
+# TruthLens generated backups and temporary inspection files
+data/history/
+data/processed/*_backup.*
+data/vector_store/*_backup.*
+data/processed/inspection/
+data/processed/table_review/
+data/processed/kb1_ocr_300dpi/
+data/processed/kb1_ocr_400dpi/
+data/processed/page9_ocr_300dpi.txt
+data/processed/kb2_kb3_review.json
+
+
+# Development and diagnostic scripts
+advanced_chunker_copy.txt
+bm25_diagnostic.py
+wpr_cws_diagnostic.py
+check_*.py
+compare_*.py
+find_cws_*.py
+inspect_*.py
+parse_kb1_page9.py
+render_kb1_table_pages.py
+utils/*_backup.py

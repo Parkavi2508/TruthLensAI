@@ -1,0 +1,86 @@
+[
+    {
+        "year": "2023-24",
+        "rural_male": 2.7,
+        "rural_female": 2.1,
+        "rural_person": 2.5,
+        "urban_male": 4.4,
+        "urban_female": 7.1,
+        "urban_person": 5.1,
+        "rural_urban_male": 3.2,
+        "rural_urban_female": 3.2,
+        "rural_urban_person": 3.2
+    },
+    {
+        "year": "2022-23",
+        "rural_male": 2.7,
+        "rural_female": 1.8,
+        "rural_person": 2.4,
+        "urban_male": 4.7,
+        "urban_female": 7.5,
+        "urban_person": 5.4,
+        "rural_urban_male": 3.3,
+        "rural_urban_female": 2.9,
+        "rural_urban_person": 3.2
+    },
+    {
+        "year": "2021-22",
+        "rural_male": 3.8,
+        "rural_female": 2.1,
+        "rural_person": 3.2,
+        "urban_male": 5.8,
+        "urban_female": 7.9,
+        "urban_person": 6.3,
+        "rural_urban_male": 4.4,
+        "rural_urban_female": 3.3,
+        "rural_urban_person": 4.1
+    },
+    {
+        "year": "2020-21",
+        "rural_male": 3.8,
+        "rural_female": 2.1,
+        "rural_person": 3.3,
+        "urban_male": 6.1,
+        "urban_female": 8.6,
+        "urban_person": 6.7,
+        "rural_urban_male": 4.5,
+        "rural_urban_female": 3.5,
+        "rural_urban_person": 4.2
+    },
+    {
+        "year": "2019-20",
+        "rural_male": 4.5,
+        "rural_female": 2.6,
+        "rural_person": 3.9,
+        "urban_male": 6.4,
+        "urban_female": 8.9,
+        "urban_person": 6.9,
+        "rural_urban_male": 5.0,
+        "rural_urban_female": 4.2,
+        "rural_urban_person": 4.8
+    },
+    {
+        "year": "2018-19",
+        "rural_male": 5.5,
+        "rural_female": 3.5,
+        "rural_person": 5.0,
+        "urban_male": 7.0,
+        "urban_female": 9.8,
+        "urban_person": 7.6,
+        "rural_urban_male": 6.0,
+        "rural_urban_female": 5.1,
+        "rural_urban_person": 5.8
+    },
+    {
+        "year": "2017-18",
+        "rural_male": 5.7,
+        "rural_female": 3.8,
+        "rural_person": 5.3,
+        "urban_male": 6.9,
+        "urban_female": 10.8,
+        "urban_person": 7.7,
+        "rural_urban_male": 6.1,
+        "rural_urban_female": 5.6,
+        "rural_urban_person": 6.0
+    }
+]

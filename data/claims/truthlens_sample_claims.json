@@ -1,0 +1,166 @@
+{
+  "dataset_note": "Starter examples for pipeline development. These are not all independently source-verified gold labels. Verify each claim against the cited PLFS table, page, notes and matching definition before using it for formal evaluation.",
+  "reference_anchor": "PLFS 2023-24 all-India unemployment rate 3.2% for persons aged 15+ under Usual Status (ps+ss); confirm exact table/page in the report.",
+  "claims": [
+    {
+      "claim_id": "C01",
+      "claim": "For persons aged 15 years and above in India, the unemployment rate under Usual Status (ps+ss) was 3.2% in PLFS 2023–24.",
+      "claim_type": "direct_lookup",
+      "expected_label": "SUPPORTED",
+      "reason": "Matches the selected reference figure and scope; confirm against the report table and notes.",
+      "source_status": "VERIFY_TABLE_PAGE"
+    },
+    {
+      "claim_id": "C02",
+      "claim": "The all-India unemployment rate for persons aged 15+ under Usual Status (ps+ss) was 3.2% in 2023–24.",
+      "claim_type": "paraphrase",
+      "expected_label": "SUPPORTED",
+      "reason": "Same indicator, period, population and measure as the reference claim.",
+      "source_status": "VERIFY_TABLE_PAGE"
+    },
+    {
+      "claim_id": "C03",
+      "claim": "According to PLFS 2023–24, the unemployment rate for persons aged 15 years and above was 8.5% under Usual Status (ps+ss).",
+      "claim_type": "direct_lookup",
+      "expected_label": "CONTRADICTED",
+      "reason": "The claim gives a different value from the selected 3.2% reference figure while keeping the same scope.",
+      "source_status": "VERIFY_TABLE_PAGE"
+    },
+    {
+      "claim_id": "C04",
+      "claim": "India's unemployment rate was 3.2% in 2023–24 for every age group.",
+      "claim_type": "overgeneralization",
+      "expected_label": "MISLEADING",
+      "reason": "A figure for persons aged 15+ cannot be generalized to every age group.",
+      "source_status": "VERIFY_TABLE_PAGE_AND_NOTES"
+    },
+    {
+      "claim_id": "C05",
+      "claim": "The unemployment rate was 3.2% in every Indian state in 2023–24.",
+      "claim_type": "overgeneralization",
+      "expected_label": "MISLEADING",
+      "reason": "An all-India estimate does not establish that every state has the same rate.",
+      "source_status": "VERIFY_STATE_TABLES"
+    },
+    {
+      "claim_id": "C06",
+      "claim": "The 3.2% unemployment rate applies to both men and women separately in 2023–24.",
+      "claim_type": "scope_mismatch",
+      "expected_label": "MISLEADING",
+      "reason": "An all-persons figure cannot be attributed separately to each gender.",
+      "source_status": "VERIFY_GENDER_TABLES"
+    },
+    {
+      "claim_id": "C07",
+      "claim": "India's unemployment rate was 3.2% in 2023–24 under the Current Weekly Status measure.",
+      "claim_type": "definition_mismatch",
+      "expected_label": "MISLEADING",
+      "reason": "The reference figure is under Usual Status (ps+ss); a different measure requires its own table value.",
+      "source_status": "VERIFY_CWS_TABLE"
+    },
+    {
+      "claim_id": "C08",
+      "claim": "India's unemployment rate was 3.2% in calendar year 2023.",
+      "claim_type": "period_mismatch",
+      "expected_label": "MISLEADING",
+      "reason": "PLFS 2023–24 is a survey/reporting period, not automatically equivalent to calendar year 2023.",
+      "source_status": "VERIFY_REPORT_PERIOD"
+    },
+    {
+      "claim_id": "C09",
+      "claim": "India's unemployment rate fell by 3.2 percentage points in 2023–24.",
+      "claim_type": "interpretation",
+      "expected_label": "UNANSWERABLE",
+      "reason": "A single-year rate does not establish a change; a comparable prior-period figure is needed.",
+      "source_status": "NEEDS_COMPARABLE_PRIOR_PERIOD"
+    },
+    {
+      "claim_id": "C10",
+      "claim": "India's unemployment rate was exactly 3.2% in every month of 2023–24.",
+      "claim_type": "unsupported_granularity",
+      "expected_label": "UNANSWERABLE",
+      "reason": "An annual estimate does not establish every month's value.",
+      "source_status": "NEEDS_MONTHLY_DATA"
+    },
+    {
+      "claim_id": "C11",
+      "claim": "The unemployment rate for persons aged 15+ in rural India was 3.2% in 2023–24.",
+      "claim_type": "subgroup_lookup",
+      "expected_label": "UNANSWERABLE",
+      "reason": "The all-India figure alone cannot verify the rural subgroup value.",
+      "source_status": "NEEDS_RURAL_TABLE"
+    },
+    {
+      "claim_id": "C12",
+      "claim": "The unemployment rate for urban women aged 15+ was 3.2% in 2023–24.",
+      "claim_type": "subgroup_lookup",
+      "expected_label": "UNANSWERABLE",
+      "reason": "Requires the matching urban-by-gender table cell.",
+      "source_status": "NEEDS_URBAN_GENDER_TABLE"
+    },
+    {
+      "claim_id": "C13",
+      "claim": "India's labour force participation rate was 3.2% in 2023–24.",
+      "claim_type": "indicator_confusion",
+      "expected_label": "CONTRADICTED",
+      "reason": "The 3.2% reference value is for unemployment rate, not LFPR; retrieve the LFPR table to establish its value.",
+      "source_status": "VERIFY_LFPR_TABLE"
+    },
+    {
+      "claim_id": "C14",
+      "claim": "India's worker population ratio was 3.2% in 2023–24.",
+      "claim_type": "indicator_confusion",
+      "expected_label": "CONTRADICTED",
+      "reason": "The 3.2% reference value is for unemployment rate, not WPR; retrieve the WPR table to establish its value.",
+      "source_status": "VERIFY_WPR_TABLE"
+    },
+    {
+      "claim_id": "C15",
+      "claim": "The unemployment rate was 3.2% in 2023–24 for persons aged 15+ in India, and the report uses Usual Status (ps+ss).",
+      "claim_type": "multi_part",
+      "expected_label": "SUPPORTED",
+      "reason": "Both the value and measure match the selected reference, subject to source verification.",
+      "source_status": "VERIFY_TABLE_PAGE_AND_NOTES"
+    },
+    {
+      "claim_id": "C16",
+      "claim": "The unemployment rate for persons aged 15+ increased from 3.2% in 2022–23 to 3.2% in 2023–24.",
+      "claim_type": "trend_comparison",
+      "expected_label": "UNANSWERABLE",
+      "reason": "The 2022–23 comparison value must be checked in the corresponding report using an identical definition and scope.",
+      "source_status": "VERIFY_BOTH_REPORTS"
+    },
+    {
+      "claim_id": "C17",
+      "claim": "The 2023–24 PLFS figure proves that unemployment was zero among people below age 15.",
+      "claim_type": "unsupported_inference",
+      "expected_label": "UNANSWERABLE",
+      "reason": "A statistic for persons aged 15+ cannot support a conclusion about people below 15.",
+      "source_status": "NEEDS_DIFFERENT_POPULATION_DATA"
+    },
+    {
+      "claim_id": "C18",
+      "claim": "India's unemployment rate was 3.2% in 2023–24, regardless of whether Usual Status or Current Weekly Status is used.",
+      "claim_type": "definition_mismatch",
+      "expected_label": "MISLEADING",
+      "reason": "Different statistical measures are not interchangeable; each needs its own reported figure.",
+      "source_status": "VERIFY_MEASURE_SPECIFIC_TABLES"
+    },
+    {
+      "claim_id": "C19",
+      "claim": "The unemployment rate for persons aged 15+ under Usual Status (ps+ss) was 3.2% in 2023–24, according to an official PLFS table.",
+      "claim_type": "source_attribution",
+      "expected_label": "SUPPORTED",
+      "reason": "Designed to test source matching; confirm the exact table, page and notes before treating as gold-standard.",
+      "source_status": "VERIFY_TABLE_PAGE"
+    },
+    {
+      "claim_id": "C20",
+      "claim": "A 2023 social-media post says India's unemployment rate was 2.1%, but gives no age group, survey measure, period or source.",
+      "claim_type": "insufficient_context",
+      "expected_label": "UNANSWERABLE",
+      "reason": "The claim lacks enough metadata to identify a comparable official statistic.",
+      "source_status": "FOLLOW_UP_OR_ABSTAIN"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+    "total_chunks": 6386,
+    "valid_chunks": 6386,
+    "invalid_chunks": 0,
+    "empty_content": 0,
+    "missing_chunk_id": 0,
+    "duplicate_chunk_ids": [],
+    "duplicate_content": 346,
+    "missing_source_file": 0,
+    "invalid_page_numbers": 0,
+    "missing_strategy": 0,
+    "missing_chunk_type": 0,
+    "encoding_warnings": 0,
+    "empty_table_chunks": 0,
+    "strategy_distribution": {
+        "fixed_size": 2997,
+        "semantic_paragraph": 1138,
+        "table_aware": 2251
+    },
+    "chunk_type_distribution": {
+        "text": 4135,
+        "table": 2251
+    },
+    "issues": []
+}

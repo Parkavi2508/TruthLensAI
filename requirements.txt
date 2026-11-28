@@ -1,0 +1,15 @@
+streamlit
+flask
+flask-cors
+gunicorn
+python-dotenv
+pandas
+numpy
+pymupdf
+pdfplumber
+sentence-transformers
+faiss-cpu
+rank-bm25
+google-genai
+pydantic
+pytest
